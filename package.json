@@ -34,7 +34,7 @@
     "url": "https://github.com/sahillangoo/listify-php/issues"
   },
   "devDependencies": {
-    "@playwright/test": "^1.37.1",
-    "playwright": "^1.37.1"
+    "@playwright/test": "^1.66.1",
+    "playwright": "^1.66.1"
   }
 }
